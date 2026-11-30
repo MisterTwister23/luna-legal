@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "effective_date": "2026-11-30",
+  "base_url": "https://mistertwister23.github.io/luna-legal/",
+  "documents": {
+    "en": {
+      "terms": "https://mistertwister23.github.io/luna-legal/en/terms.html",
+      "privacy": "https://mistertwister23.github.io/luna-legal/en/privacy.html",
+      "subscription": "https://mistertwister23.github.io/luna-legal/en/subscription.html"
+    },
+    "es": {
+      "terms": "https://mistertwister23.github.io/luna-legal/es/terms.html",
+      "privacy": "https://mistertwister23.github.io/luna-legal/es/privacy.html",
+      "subscription": "https://mistertwister23.github.io/luna-legal/es/subscription.html"
+    },
+    "pt-BR": {
+      "terms": "https://mistertwister23.github.io/luna-legal/pt-BR/terms.html",
+      "privacy": "https://mistertwister23.github.io/luna-legal/pt-BR/privacy.html",
+      "subscription": "https://mistertwister23.github.io/luna-legal/pt-BR/subscription.html"
+    },
+    "fr": {
+      "terms": "https://mistertwister23.github.io/luna-legal/fr/terms.html",
+      "privacy": "https://mistertwister23.github.io/luna-legal/fr/privacy.html",
+      "subscription": "https://mistertwister23.github.io/luna-legal/fr/subscription.html"
+    },
+    "de": {
+      "terms": "https://mistertwister23.github.io/luna-legal/de/terms.html",
+      "privacy": "https://mistertwister23.github.io/luna-legal/de/privacy.html",
+      "subscription": "https://mistertwister23.github.io/luna-legal/de/subscription.html"
+    },
+    "uk": {
+      "terms": "https://mistertwister23.github.io/luna-legal/uk/terms.html",
+      "privacy": "https://mistertwister23.github.io/luna-legal/uk/privacy.html",
+      "subscription": "https://mistertwister23.github.io/luna-legal/uk/subscription.html"
+    },
+    "ru": {
+      "terms": "https://mistertwister23.github.io/luna-legal/ru/terms.html",
+      "privacy": "https://mistertwister23.github.io/luna-legal/ru/privacy.html",
+      "subscription": "https://mistertwister23.github.io/luna-legal/ru/subscription.html"
+    },
+    "pl": {
+      "terms": "https://mistertwister23.github.io/luna-legal/pl/terms.html",
+      "privacy": "https://mistertwister23.github.io/luna-legal/pl/privacy.html",
+      "subscription": "https://mistertwister23.github.io/luna-legal/pl/subscription.html"
+    },
+    "id": {
+      "terms": "https://mistertwister23.github.io/luna-legal/id/terms.html",
+      "privacy": "https://mistertwister23.github.io/luna-legal/id/privacy.html",
+      "subscription": "https://mistertwister23.github.io/luna-legal/id/subscription.html"
+    },
+    "tr": {
+      "terms": "https://mistertwister23.github.io/luna-legal/tr/terms.html",
+      "privacy": "https://mistertwister23.github.io/luna-legal/tr/privacy.html",
+      "subscription": "https://mistertwister23.github.io/luna-legal/tr/subscription.html"
+    }
+  }
+}
